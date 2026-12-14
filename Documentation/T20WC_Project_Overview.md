@@ -69,4 +69,4 @@ includes:
 This project demonstrates an end-to-end data analysis workflow using
 MySQL and Power BI. It brings together database design, data
 preparation, SQL querying, and dashboard development to explore T20
-World Cup match and player statistics.
+World Cup match and player statistics..
